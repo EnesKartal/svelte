@@ -1,5 +1,37 @@
 # svelte
 
+## 5.60.2
+
+### Patch Changes
+
+- fix: preserve enclosing DOM boundaries when hydrating async components ([#18960](https://github.com/sveltejs/svelte/pull/18960))
+
+- fix: release pending async initialization when its branch is destroyed ([#19353](https://github.com/sveltejs/svelte/pull/19353))
+
+- fix: keep numeric progress and meter values in sync when their bounds change ([#19164](https://github.com/sveltejs/svelte/pull/19164))
+
+- fix: respect active batch and fork values in state proxy membership and length checks ([#19546](https://github.com/sveltejs/svelte/pull/19546))
+
+- chore: use importNode everywhere ([#19561](https://github.com/sveltejs/svelte/pull/19561))
+
+- fix: exclude inherited properties from object rest destructuring ([#19207](https://github.com/sveltejs/svelte/pull/19207))
+
+- fix: preserve rendering context when await blocks receive synchronous thenables ([#19556](https://github.com/sveltejs/svelte/pull/19556))
+
+- fix: preserve negative zero during static expression evaluation ([#19202](https://github.com/sveltejs/svelte/pull/19202))
+
+- fix: avoid exponential self-invalidation walks through shared derived dependencies ([#19033](https://github.com/sveltejs/svelte/pull/19033))
+
+- fix: hydrate async components with CSS custom properties correctly ([#19356](https://github.com/sveltejs/svelte/pull/19356))
+
+- fix: preserve all code points in named character references ([#19200](https://github.com/sveltejs/svelte/pull/19200))
+
+- fix: preserve reactive context when nested async helpers suspend in development ([#19181](https://github.com/sveltejs/svelte/pull/19181))
+
+- fix: use valid HTML comments for server-rendered customizable select anchors ([#18987](https://github.com/sveltejs/svelte/pull/18987))
+
+- fix: avoid creating each fallback effects without DOM nodes ([#19321](https://github.com/sveltejs/svelte/pull/19321))
+
 ## 5.60.1
 
 ### Patch Changes
